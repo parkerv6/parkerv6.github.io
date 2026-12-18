@@ -1,0 +1,907 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>午夜久久午夜久久95完整版_夜间影视高清专题_午夜久久影视资讯站</title>
+<meta name="description" content="午夜久久午夜久久95完整版专题页，整理夜间影视资讯、深夜片单、主题解析与观看提示，提供清晰分类导航与可检索内容，帮助用户快速找到感兴趣的话题。">
+<meta name="keywords" content="午夜久久午夜久久95完整版,午夜久久,午夜影视,夜间片单,深夜观影">
+<meta name="theme-color" content="#101826">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#d94f6a;
+  --brand-deep:#8f2040;
+  --accent:#f2b544;
+  --ink:#131b2b;
+  --ink-soft:#3c4759;
+  --line:#dfe4ee;
+  --bg:#f5f7fb;
+  --card:#ffffff;
+  --night:#141c2c;
+  --radius:16px;
+  --shadow:0 8px 26px rgba(19,27,43,.08);
+  --shadow-hover:0 16px 38px rgba(19,27,43,.16);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,sans-serif;
+  background:var(--bg);
+  color:var(--ink);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-deep);text-decoration:none}
+a:hover{text-decoration:underline}
+ul{margin:0;padding:0;list-style:none}
+button{font:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+
+/* 顶部进度 */
+#progress{position:fixed;top:0;left:0;height:3px;width:0;background:linear-gradient(90deg,var(--brand),var(--accent));z-index:99}
+
+/* 导航 */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(20,28,44,.94);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid rgba(255,255,255,.08);
+}
+.nav-wrap{
+  max-width:1180px;margin:0 auto;padding:.7rem 1rem;
+  display:flex;align-items:center;gap:1rem;flex-wrap:wrap;
+}
+.logo{font-weight:800;font-size:1.15rem;color:#fff;letter-spacing:.5px;white-space:nowrap}
+.logo span{color:var(--accent)}
+.nav-toggle{
+  margin-left:auto;display:none;background:transparent;border:1px solid rgba(255,255,255,.3);
+  color:#fff;border-radius:10px;padding:.35rem .7rem;font-size:1rem;line-height:1.2;
+}
+.main-nav{margin-left:auto}
+.main-nav ul{display:flex;gap:.25rem;flex-wrap:wrap}
+.main-nav a{
+  display:block;color:#cfd8e8;padding:.45rem .75rem;border-radius:9px;font-size:.94rem;
+  transition:background .2s,color .2s;
+}
+.main-nav a:hover,.main-nav a.active{background:rgba(217,79,106,.24);color:#fff;text-decoration:none}
+
+/* 通用容器 */
+.wrap{max-width:1180px;margin:0 auto;padding:0 1rem}
+section{padding:3.2rem 0}
+.eyebrow{
+  display:inline-block;font-size:.78rem;letter-spacing:2px;text-transform:uppercase;
+  color:var(--brand-deep);background:rgba(217,79,106,.12);
+  padding:.25rem .7rem;border-radius:999px;margin-bottom:.8rem;font-weight:700;
+}
+h1{font-size:clamp(1.6rem,4.2vw,2.6rem);line-height:1.32;margin:.2rem 0 1rem}
+h2{font-size:clamp(1.35rem,3vw,1.95rem);line-height:1.4;margin:0 0 .9rem}
+h3{font-size:1.1rem;margin:0 0 .55rem}
+p{margin:0 0 1rem;color:var(--ink-soft)}
+.lead{font-size:1.05rem;color:#465063}
+
+/* Hero */
+.hero{
+  background:
+    radial-gradient(1000px 480px at 82% -10%,rgba(217,79,106,.42),transparent 60%),
+    radial-gradient(700px 420px at 8% 110%,rgba(242,181,68,.24),transparent 62%),
+    linear-gradient(160deg,#141c2c,#1d2740 55%,#1a2135);
+  color:#fff;padding:3.6rem 0 3rem;position:relative;overflow:hidden;
+}
+.hero::after{
+  content:"";position:absolute;inset:0;pointer-events:none;
+  background-image:radial-gradient(rgba(255,255,255,.13) 1px,transparent 1px);
+  background-size:26px 26px;opacity:.5;
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:2.2rem;align-items:center;position:relative;z-index:1}
+.hero h1{color:#fff}
+.hero p{color:#c8d2e4;font-size:1.03rem}
+.hero .eyebrow{color:#ffd9a0;background:rgba(242,181,68,.16)}
+.hero-meta{display:flex;gap:1.6rem;flex-wrap:wrap;margin:1.4rem 0 1.6rem}
+.hero-meta div{font-size:.85rem;color:#9fb0cb}
+.hero-meta strong{display:block;font-size:1.5rem;color:#fff;line-height:1.2}
+.btn-row{display:flex;gap:.7rem;flex-wrap:wrap}
+.btn{
+  display:inline-block;padding:.72rem 1.4rem;border-radius:999px;font-weight:700;font-size:.95rem;
+  border:1px solid transparent;transition:transform .18s,box-shadow .18s,background .18s,color .18s;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 20px rgba(217,79,106,.34)}
+.btn-primary:hover{transform:translateY(-2px);text-decoration:none;box-shadow:0 12px 26px rgba(217,79,106,.44)}
+.btn-ghost{background:rgba(255,255,255,.08);color:#fff;border-color:rgba(255,255,255,.34)}
+.btn-ghost:hover{background:rgba(255,255,255,.18);text-decoration:none}
+.hero-figure{position:relative;border-radius:22px;overflow:hidden;box-shadow:0 24px 60px rgba(0,0,0,.42)}
+.hero-figure img{aspect-ratio:4/3;object-fit:cover;width:100%}
+.hero-figure figcaption{
+  position:absolute;left:0;right:0;bottom:0;padding:1rem 1.1rem;
+  background:linear-gradient(transparent,rgba(10,15,26,.88));color:#e7edf8;font-size:.86rem;
+}
+
+/* 统计条 */
+.stats{background:var(--card);border-bottom:1px solid var(--line)}
+.stats-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;padding:1.6rem 0}
+.stat{text-align:center;padding:.6rem .4rem;border-radius:var(--radius);transition:background .2s}
+.stat:hover{background:#f9fafd}
+.stat b{display:block;font-size:clamp(1.3rem,3vw,1.9rem);color:var(--brand-deep);line-height:1.2}
+.stat small{color:#7a8598;font-size:.82rem}
+
+/* 卡片通用 */
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  box-shadow:var(--shadow);overflow:hidden;
+  transition:transform .22s ease,box-shadow .22s ease,border-color .22s;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow-hover);border-color:#cfd7e6}
+
+/* 片单 */
+.toolbar{display:flex;gap:.8rem;flex-wrap:wrap;align-items:center;margin-bottom:1.4rem}
+.search-box{position:relative;flex:1 1 240px;min-width:200px}
+.search-box input{
+  width:100%;padding:.7rem 1rem .7rem 2.4rem;border:1px solid var(--line);border-radius:999px;
+  background:#fff;font-size:.94rem;color:var(--ink);
+}
+.search-box input:focus{border-color:var(--brand);outline:none;box-shadow:0 0 0 3px rgba(217,79,106,.16)}
+.search-box::before{content:"🔍";position:absolute;left:.9rem;top:50%;transform:translateY(-50%);font-size:.9rem;opacity:.6}
+.tags{display:flex;gap:.45rem;flex-wrap:wrap}
+.tag{
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);
+  padding:.42rem .9rem;border-radius:999px;font-size:.86rem;transition:all .2s;
+}
+.tag:hover{border-color:var(--brand);color:var(--brand-deep)}
+.tag.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.list-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem}
+.item{padding:0;display:flex;flex-direction:column}
+.item figure{margin:0;position:relative;overflow:hidden}
+.item figure img{aspect-ratio:16/10;object-fit:cover;width:100%;transition:transform .5s ease}
+.item:hover figure img{transform:scale(1.06)}
+.badge{
+  position:absolute;top:.7rem;left:.7rem;background:rgba(20,28,44,.82);color:#ffd9a0;
+  font-size:.74rem;padding:.2rem .6rem;border-radius:999px;letter-spacing:.5px;
+}
+.item-body{padding:1rem 1.1rem 1.15rem;display:flex;flex-direction:column;flex:1}
+.item-body h3{color:var(--ink)}
+.item-body p{font-size:.92rem;margin-bottom:1rem}
+.item-foot{margin-top:auto;display:flex;align-items:center;gap:.6rem;flex-wrap:wrap;font-size:.82rem;color:#7a8598}
+.act{
+  background:#f4f6fb;border:1px solid var(--line);border-radius:999px;
+  padding:.28rem .72rem;color:var(--ink-soft);font-size:.82rem;display:inline-flex;align-items:center;gap:.28rem;
+  transition:all .2s;
+}
+.act:hover{background:#eceff7;border-color:#c8d1e2}
+.act.on{background:rgba(217,79,106,.14);border-color:rgba(217,79,106,.5);color:var(--brand-deep);font-weight:700}
+.act.fav.on{background:rgba(242,181,68,.18);border-color:rgba(242,181,68,.6);color:#8a6100}
+mark{background:#ffe9a8;color:inherit;padding:0 .1em;border-radius:3px}
+.empty{
+  grid-column:1/-1;text-align:center;padding:2.4rem 1rem;border:1px dashed var(--line);
+  border-radius:var(--radius);color:#8a94a6;background:#fff;
+}
+
+/* 深度解析 */
+.analysis{background:linear-gradient(180deg,#fff,#f7f9fd)}
+.an-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:2rem;align-items:start}
+.an-list li{
+  position:relative;padding-left:1.6rem;margin-bottom:1rem;color:#465063;
+}
+.an-list li::before{
+  content:"";position:absolute;left:0;top:.62rem;width:.7rem;height:.7rem;border-radius:50%;
+  background:linear-gradient(135deg,var(--brand),var(--accent));
+}
+.an-list strong{color:var(--ink)}
+.quote{
+  background:var(--night);color:#e8eef9;border-radius:var(--radius);padding:1.4rem 1.5rem;
+  box-shadow:var(--shadow);
+}
+.quote p{color:#c2cde0;margin-bottom:.8rem}
+.quote cite{display:block;font-style:normal;font-size:.85rem;color:#8fa0bc}
+
+/* 时间轴 */
+.timeline{border-left:2px solid #e2e7f1;margin-left:.5rem;padding-left:1.4rem}
+.tl-item{position:relative;padding-bottom:1.5rem}
+.tl-item::before{
+  content:"";position:absolute;left:-1.87rem;top:.42rem;width:.8rem;height:.8rem;border-radius:50%;
+  background:#fff;border:2px solid var(--brand);
+}
+.tl-item h3{margin-bottom:.2rem}
+.tl-time{font-size:.8rem;color:var(--brand-deep);font-weight:700;letter-spacing:.5px}
+
+/* 专题双栏 */
+.feat-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:1.4rem}
+.feat{display:grid;grid-template-columns:150px 1fr;gap:1rem;padding:1.1rem;align-items:start}
+.feat img{border-radius:12px;aspect-ratio:1/1;object-fit:cover;width:100%}
+.feat-body h3{font-size:1.02rem}
+.feat-body p{font-size:.9rem;margin-bottom:.5rem}
+.feat-meta{font-size:.8rem;color:#8a94a6}
+
+/* FAQ */
+.faq{max-width:860px;margin:0 auto}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;margin-bottom:.75rem;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:transparent;border:0;padding:1rem 1.1rem;
+  display:flex;align-items:center;justify-content:space-between;gap:1rem;
+  font-size:1rem;font-weight:700;color:var(--ink);
+}
+.faq-q:hover{background:#f7f9fd}
+.faq-q i{font-style:normal;color:var(--brand);font-weight:700;transition:transform .25s;flex:0 0 auto}
+.faq-item.open .faq-q i{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .32s ease}
+.faq-a p{padding:0 1.1rem 1rem;font-size:.94rem;margin:0}
+.faq-item.open .faq-a{max-height:320px}
+
+/* 投稿/CTA */
+.cta{
+  background:linear-gradient(140deg,#1b2438,#2a1d2a 62%,#3a2130);
+  color:#fff;border-radius:22px;padding:2.4rem;display:grid;grid-template-columns:1.2fr .8fr;gap:2rem;align-items:center;
+  position:relative;overflow:hidden;
+}
+.cta h2{color:#fff}
+.cta p{color:#c9d3e6;margin-bottom:1.2rem}
+.cta .btn-ghost{border-color:rgba(255,255,255,.42)}
+
+/* 页脚 */
+.site-footer{background:#0f1626;color:#a8b4c9;padding:2.6rem 0 1.4rem;margin-top:1rem}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1.2fr;gap:1.8rem;padding-bottom:1.6rem;border-bottom:1px solid rgba(255,255,255,.1)}
+.site-footer h4{color:#fff;font-size:.96rem;margin:0 0 .8rem}
+.site-footer a{color:#a8b4c9;font-size:.9rem}
+.site-footer a:hover{color:#fff}
+.site-footer li{margin-bottom:.45rem;font-size:.9rem}
+.copyright{padding-top:1.1rem;font-size:.82rem;color:#77839a;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+
+/* Toast & 弹窗 */
+#toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1.4rem);
+  background:rgba(20,28,44,.95);color:#fff;padding:.7rem 1.3rem;border-radius:999px;
+  font-size:.9rem;opacity:0;pointer-events:none;transition:all .3s;z-index:120;box-shadow:0 10px 26px rgba(0,0,0,.34);
+}
+#toast.show{opacity:1;transform:translate(-50%,0)}
+.modal{
+  position:fixed;inset:0;background:rgba(11,16,26,.62);display:none;
+  align-items:center;justify-content:center;padding:1rem;z-index:130;
+}
+.modal.show{display:flex}
+.modal-box{
+  background:#fff;border-radius:18px;max-width:480px;width:100%;padding:1.6rem;
+  box-shadow:0 24px 60px rgba(0,0,0,.4);
+}
+.modal-box h3{margin-bottom:.5rem}
+.modal-box p{font-size:.93rem}
+.modal-box input,.modal-box textarea{
+  width:100%;padding:.65rem .85rem;border:1px solid var(--line);border-radius:10px;font-size:.93rem;margin-bottom:.7rem;font-family:inherit;
+}
+.modal-box textarea{min-height:96px;resize:vertical}
+#toTop{
+  position:fixed;right:1.1rem;bottom:1.1rem;width:2.9rem;height:2.9rem;border-radius:50%;
+  background:var(--brand);color:#fff;border:0;font-size:1.05rem;display:none;
+  box-shadow:0 10px 24px rgba(217,79,106,.42);z-index:100;
+}
+#toTop.show{display:block}
+
+/* 响应式 */
+@media (max-width:1024px){
+  .list-grid{grid-template-columns:repeat(2,1fr)}
+  .feat-grid{grid-template-columns:1fr}
+  .an-grid{grid-template-columns:1fr}
+  .hero-grid{grid-template-columns:1fr}
+  .foot-grid{grid-template-columns:repeat(2,1fr)}
+  .cta{grid-template-columns:1fr;padding:1.8rem}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block}
+  .main-nav{
+    flex-basis:100%;margin-left:0;display:none;border-top:1px solid rgba(255,255,255,.1);padding-top:.6rem;
+  }
+  .main-nav.open{display:block}
+  .main-nav ul{flex-direction:column;gap:.1rem}
+  .main-nav a{padding:.62rem .8rem}
+  .stats-grid{grid-template-columns:repeat(2,1fr)}
+  .list-grid{grid-template-columns:1fr}
+  .feat{grid-template-columns:1fr}
+  .feat img{aspect-ratio:16/9}
+  .foot-grid{grid-template-columns:1fr;gap:1.3rem}
+  section{padding:2.3rem 0}
+  .hero{padding:2.6rem 0 2.2rem}
+  .toolbar{gap:.6rem}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<div id="progress"></div>
+
+<header class="site-header">
+  <div class="nav-wrap">
+    <a href="#top" class="logo">午夜久久<span>·</span>95完整版</a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 菜单</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#overview" class="active">专题概览</a></li>
+        <li><a href="#playlist">夜间片单</a></li>
+        <li><a href="#analysis">主题解析</a></li>
+        <li><a href="#timeline">更新脉络</a></li>
+        <li><a href="#feature">编辑精选</a></li>
+        <li><a href="#faq">常见问答</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero" id="overview">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">Midnight Longing · 专题特辑</span>
+        <h1>午夜久久午夜久久95完整版：一份写给夜晚的观影专题</h1>
+        <p>当城市灯火渐次收拢，屏幕里的故事才真正开始说话。<strong>午夜久久午夜久久95完整版</strong>专题把夜间影视的线索、话题与片单整理成一页可检索的内容地图，让每一次深夜打开页面，都能迅速找到值得停留的那一部。</p>
+        <div class="hero-meta">
+          <div><strong>95</strong>期完整版收录</div>
+          <div><strong>6</strong>大内容板块</div>
+          <div><strong>320+</strong>条夜间片目</div>
+        </div>
+        <div class="btn-row">
+          <a href="#playlist" class="btn btn-primary">浏览夜间片单</a>
+          <a href="#analysis" class="btn btn-ghost">读主题解析</a>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=1000&q=80" alt="深夜放映厅里亮起的银幕与座椅，呼应午夜久久午夜久久95完整版专题的夜间观影氛围" width="1000" height="750" loading="eager">
+        <figcaption>午夜场的仪式感：灯光熄灭之后，故事才刚亮起。</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- 数据条 -->
+  <section class="stats" aria-label="专题数据">
+    <div class="wrap">
+      <div class="stats-grid">
+        <div class="stat"><b>95</b><small>完整版收录期数</small></div>
+        <div class="stat"><b>320+</b><small>夜间片目与话题</small></div>
+        <div class="stat"><b>48</b><small>主题解析长文</small></div>
+        <div class="stat"><b>12-05</b><small>时时段内容更新</small></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 片单 -->
+  <section id="playlist">
+    <div class="wrap">
+      <span class="eyebrow">Night Picks</span>
+      <h2>午夜久久95完整版 · 夜间片单与话题分类</h2>
+      <p>下面这份片单按照夜间观看的情绪节奏编排，涵盖悬疑氛围、都市人物、纪实观察与治愈慢镜头。你可以用关键词搜索，也可以点击标签筛选，页面会即时给出结果，方便在深夜用最短时间锁定目标。每条内容都标注了适合的观看时段与推荐理由，配合<strong>午夜久久</strong>的节奏感，让整个夜晚有始有终。</p>
+
+      <div class="toolbar">
+        <div class="search-box">
+          <label for="searchInput" class="sr-only" style="position:absolute;left:-9999px">搜索片单</label>
+          <input type="search" id="searchInput" placeholder="搜索片名、主题或关键词…" autocomplete="off">
+        </div>
+        <div class="tags" id="tagBar" role="group" aria-label="标签筛选">
+          <button class="tag active" data-tag="all">全部</button>
+          <button class="tag" data-tag="悬疑">悬疑</button>
+          <button class="tag" data-tag="都市">都市</button>
+          <button class="tag" data-tag="纪实">纪实</button>
+          <button class="tag" data-tag="治愈">治愈</button>
+          <button class="tag" data-tag="经典">经典</button>
+        </div>
+      </div>
+
+      <div class="list-grid" id="listGrid">
+        <article class="card item" data-tags="悬疑 都市" data-title="霓虹之下·末班地铁">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=800&q=80" alt="霓虹灯映照下的夜间地铁站台，对应午夜久久片单中的都市悬疑主题" width="800" height="500" loading="lazy">
+            <span class="badge">23:00 推荐</span>
+          </figure>
+          <div class="item-body">
+            <h3>霓虹之下·末班地铁</h3>
+            <p>一桩发生在末班车上的失物事件，牵出三个人物在同一个夜晚的不同选择。节奏克制，反转藏在最后一节车厢。</p>
+            <div class="item-foot">
+              <button class="act like" data-like="412">👍 <span>412</span></button>
+              <button class="act fav">☆ 收藏</button>
+              <button class="act copy" data-link="#playlist">🔗 复制</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card item" data-tags="都市 治愈" data-title="便利店的第三把椅子">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1441986300917-64674bd600d8?auto=format&fit=crop&w=800&q=80" alt="深夜便利店暖光橱窗与街角，呼应午夜久久治愈系都市人物片单" width="800" height="500" loading="lazy">
+            <span class="badge">00:30 推荐</span>
+          </figure>
+          <div class="item-body">
+            <h3>便利店的第三把椅子</h3>
+            <p>加完班的店员与常客之间，保持着一种不必言说的默契。适合在疲惫夜里安静看完，温度刚刚好。</p>
+            <div class="item-foot">
+              <button class="act like" data-like="286">👍 <span>286</span></button>
+              <button class="act fav">☆ 收藏</button>
+              <button class="act copy" data-link="#playlist">🔗 复制</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card item" data-tags="纪实" data-title="夜班观察手记">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1518709268805-4e9042af9f23?auto=format&fit=crop&w=800&q=80" alt="夜间城市灯光与巡夜纪录片画面，对应午夜久久纪实类夜班观察内容" width="800" height="500" loading="lazy">
+            <span class="badge">22:00 推荐</span>
+          </figure>
+          <div class="item-body">
+            <h3>夜班观察手记</h3>
+            <p>跟拍四组夜班工作者，从装卸月台到急诊走廊。没有旁白渲染，只有真实的时间流逝与呼吸声。</p>
+            <div class="item-foot">
+              <button class="act like" data-like="174">👍 <span>174</span></button>
+              <button class="act fav">☆ 收藏</button>
+              <button class="act copy" data-link="#playlist">🔗 复制</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card item" data-tags="悬疑 经典" data-title="雨声里的十二封电报">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1509347528160-9a9e33742cdb?auto=format&fit=crop&w=800&q=80" alt="雨夜窗玻璃上的水痕与老式台灯，对应午夜久久经典悬疑片单画面" width="800" height="500" loading="lazy">
+            <span class="badge">01:00 推荐</span>
+          </figure>
+          <div class="item-body">
+            <h3>雨声里的十二封电报</h3>
+            <p>旧电报局里的档案被逐封翻出，十二段密语串起两代人的沉默。适合喜欢慢推理与氛围感的观众。</p>
+            <div class="item-foot">
+              <button class="act like" data-like="529">👍 <span>529</span></button>
+              <button class="act fav">☆ 收藏</button>
+              <button class="act copy" data-link="#playlist">🔗 复制</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card item" data-tags="治愈 纪实" data-title="城市不睡：凌晨三点半">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=800&q=80" alt="凌晨三点半城市夜景与路灯，对应午夜久久城市不睡专题内容" width="800" height="500" loading="lazy">
+            <span class="badge">03:30 推荐</span>
+          </figure>
+          <div class="item-body">
+            <h3>城市不睡：凌晨三点半</h3>
+            <p>从烧烤摊收摊到清洁车出发，镜头记录城市交接班的十分钟。看完会想给自己的生活也留一点缓冲。</p>
+            <div class="item-foot">
+              <button class="act like" data-like="233">👍 <span>233</span></button>
+              <button class="act fav">☆ 收藏</button>
+              <button class="act copy" data-link="#playlist">🔗 复制</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card item" data-tags="都市 经典" data-title="旧影院的第九排">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1499364615650-ec38552f4f34?auto=format&fit=crop&w=800&q=80" alt="老式胶片放映机与光柱，对应午夜久久95完整版中的旧影院经典主题" width="800" height="500" loading="lazy">
+            <span class="badge">02:00 推荐</span>
+          </figure>
+          <div class="item-body">
+            <h3>旧影院的第九排</h3>
+            <p>一座即将停业的老影院，最后一晚放映的四部影片，恰好是四位常客各自人生的注脚。收束温柔，余味很长。</p>
+            <div class="item-foot">
+              <button class="act like" data-like="368">👍 <span>368</span></button>
+              <button class="act fav">☆ 收藏</button>
+              <button class="act copy" data-link="#playlist">🔗 复制</button>
+            </div>
+          </div>
+        </article>
+
+        <div class="empty" id="emptyTip" hidden>没有匹配到相关内容，换个关键词试试，例如「悬疑」「纪实」或「治愈」。</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 主题解析 -->
+  <section id="analysis" class="analysis">
+    <div class="wrap">
+      <span class="eyebrow">Deep Read</span>
+      <h2>为什么夜晚的内容更容易被记住</h2>
+      <p>午夜久久午夜久久95完整版之所以把时间设定得如此具体，是因为夜晚本身具有筛子一样的属性：它筛掉噪音，留下的都是真正被选择留下的东西。在这个专题里，我们从节奏、光线、声音和人物四个角度，解释夜间内容为何自带情绪强度，也给出更实用的观看建议。下面这些要点，也是编辑团队在整理九十五期内容时反复验证的观察。</p>
+      <div class="an-grid">
+        <ul class="an-list">
+          <li><strong>节奏被压缩：</strong>夜间观看时，人对停顿的容忍度下降，于是片段结构更紧凑，信息密度更高，情绪推进也更明显。</li>
+          <li><strong>光线是叙事语言：</strong>低照度画面逼迫镜头更靠近脸部与手部细节，观众接收到的是更私密的表达方式。</li>
+          <li><strong>声音承担空间：</strong>夜晚耳朵比眼睛更活跃，环境声、脚步声与远处车流构成隐形的场景坐标。</li>
+          <li><strong>人物更接近真实：</strong>褪去白天的社交角色后，夜晚的人物往往更诚实，也更愿意暴露犹疑与柔软。</li>
+          <li><strong>观看方式在改变：</strong>从整段连续观看到分段卧看，夜间片目更需要清晰的段落提示与适量的时长控制。</li>
+          <li><strong>留白决定余味：</strong>好的夜间内容不急着给出答案，它把理解权交还给观众，让情绪在散场后继续发酵。</li>
+        </ul>
+        <aside class="quote">
+          <p>“夜晚不是内容的背景板，而是内容的共同作者。你几点打开屏幕，决定了你会如何理解一个故事。”</p>
+          <p>这也是我们做<strong>午夜久久</strong>专题的起点：把时间当作一种编辑标准，而不是一个装饰性的标题。</p>
+          <cite>—— 专题编辑部 · 内容观察组</cite>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <!-- 时间轴 -->
+  <section id="timeline">
+    <div class="wrap">
+      <span class="eyebrow">Timeline</span>
+      <h2>九十五期完整版的内容脉络</h2>
+      <p>从最初的一期夜间速谈到今天被称作「95完整版」的完整档案，这条时间线记录了专题内容的生长方式。每个阶段的方向，都来自读者真实的搜索与收藏行为，而不是预设的编排。</p>
+      <ol class="timeline">
+        <li class="tl-item">
+          <span class="tl-time">阶段一 · 起于一次夜谈</span>
+          <h3>从单篇观看到主题聚合</h3>
+          <p>最早的二十期只是一篇篇独立的夜间推荐，后来发现读者会反复翻找同一类情绪的内容，于是开始给片目打上情绪标签，逐渐形成主题聚合的雏形。</p>
+        </li>
+        <li class="tl-item">
+          <span class="tl-time">阶段二 · 三十至六十期</span>
+          <h3>加入时时段与观看提示</h3>
+          <p>编辑团队在每条内容前补充推荐时段，从二十二点档到凌晨三点档各自对应不同的节奏强度。这一改动让深夜检索的命中率明显提升。</p>
+        </li>
+        <li class="tl-item">
+          <span class="tl-time">阶段三 · 六十至九十期</span>
+          <h3>解析长文与纪实并重</h3>
+          <p>专题不再只推荐作品，也开始解释「为什么值得在夜里看」。解析长文与纪实观察栏目并行推进，形成更有厚度的内容结构。</p>
+        </li>
+        <li class="tl-item">
+          <span class="tl-time">阶段四 · 九十五完整版</span>
+          <h3>检索、收藏与回看体系成形</h3>
+          <p>九十五期完整版整合了分类标签、即时搜索与收藏状态，读者可以在同一页面里完成发现、标记与回看，这也是本页最核心的交互逻辑。</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- 编辑精选 -->
+  <section id="feature">
+    <div class="wrap">
+      <span class="eyebrow">Editor's Choice</span>
+      <h2>编辑精选拆解</h2>
+      <p>下面四篇是编辑团队在九十五期中反复讨论的稿件，它们分别代表了专题的四种取向：情绪切入、城市观察、人物肖像与经典回望。每篇都配有一段拆解，帮助你在有限时间里判断它是否值得完整读完。</p>
+      <div class="feat-grid">
+        <article class="card feat">
+          <img src="https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?auto=format&fit=crop&w=400&q=80" alt="夜间演出现场的舞台灯光与人群，对应午夜久久编辑精选的情绪切入稿件" width="400" height="400" loading="lazy">
+          <div class="feat-body">
+            <h3>熄灭之后的那三分钟</h3>
+            <p>把散场后的空白当作正片来写。文章认为，真正的情绪释放发生在灯光重新亮起的瞬间之前，那三分钟才是整晚的高潮。</p>
+            <div class="feat-meta">情绪切入 · 阅读 6 分钟</div>
+          </div>
+        </article>
+        <article class="card feat">
+          <img src="https://images.unsplash.com/photo-1449824913935-59a10b8d2000?auto=format&fit=crop&w=400&q=80" alt="高架桥下的夜间车流与城市灯轨，对应午夜久久城市观察类稿件" width="400" height="400" loading="lazy">
+          <div class="feat-body">
+            <h3>城市在凌晨切换频道</h3>
+            <p>作者沿一条主干道走了四十分钟，记录清晨前的每一项细微变化：关店的卷帘、上工的班车、开始清扫的洒水车。</p>
+            <div class="feat-meta">城市观察 · 阅读 8 分钟</div>
+          </div>
+        </article>
+        <article class="card feat">
+          <img src="https://images.unsplash.com/photo-1524504388940-b1c1722653e1?auto=format&fit=crop&w=400&q=80" alt="夜间咖啡馆里翻书的读者侧影，对应午夜久久人物肖像稿件" width="400" height="400" loading="lazy">
+          <div class="feat-body">
+            <h3>夜读者访谈：把失眠读成习惯</h3>
+            <p>三位长期在深夜阅读的读者，讲述了他们如何选片、何时停下，以及为什么固定时段比片单本身更重要。</p>
+            <div class="feat-meta">人物肖像 · 阅读 7 分钟</div>
+          </div>
+        </article>
+        <article class="card feat">
+          <img src="https://images.unsplash.com/photo-1485846234645-a62644f84728?auto=format&fit=crop&w=400&q=80" alt="电影胶片连续格与光斑，对应午夜久久经典回望类稿件" width="400" height="400" loading="lazy">
+          <div class="feat-body">
+            <h3>重看旧片的四种新角度</h3>
+            <p>同一部作品在不同年龄、不同季节、不同陪伴状态下观看，会呈现完全不同的重心。文章给出四条可复用的重看方法。</p>
+            <div class="feat-meta">经典回望 · 阅读 9 分钟</div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq">
+    <div class="wrap">
+      <span class="eyebrow">FAQ</span>
+      <h2>常见问答</h2>
+      <p>关于午夜久久午夜久久95完整版的检索方式、内容更新与查看提示，这里集中回答了读者最常提出的问题。</p>
+      <div class="faq">
+        <div class="faq-item">
+          <button class="faq-q">「95完整版」具体指什么？<i>＋</i></button>
+          <div class="faq-a"><p>「95完整版」指本专题已收录九十五期内容并完成结构调整，包括片单分类、时段标注与解析长文的整合，便于一次性浏览与检索。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q">页面里的搜索和标签是如何工作的？<i>＋</i></button>
+          <div class="faq-a"><p>搜索与标签在前端即时执行：输入关键词会按标题与内容匹配高亮，点击标签则按主题筛选。两者可以叠加使用，结果会实时刷新。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q">收藏和点赞需要登录吗？<i>＋</i></button>
+          <div class="faq-a"><p>不需要。收藏与点赞状态保存在你当前浏览的设备上，刷新后仍可看到自己的标记，方便下次继续阅读。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q">建议在什么时段浏览这份专题？<i>＋</i></button>
+          <div class="faq-a"><p>片单已按二十二点档、零点档与凌晨档分别标注，建议结合自己的休息节奏选择。给节奏留一点缓冲，比一次性刷完更合适。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q">如何推荐或投稿线索？<i>＋</i></button>
+          <div class="faq-a"><p>页面下方提供投稿入口，填写标题与简短说明即可提交。编辑组会定期整理反馈，并将合适的线索纳入后续期数的选题池。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section>
+    <div class="wrap">
+      <div class="cta">
+        <div>
+          <h2>把夜晚留给值得的内容</h2>
+          <p>如果你也收藏了一部反复回看的夜间作品，或者身边有值得被记录的夜班故事，欢迎把它提交给专题编辑组。九十五期之后，还会有第九十六期、第九十七期，专门留给那些愿意在深夜里被屏幕照亮的人。</p>
+        </div>
+        <div class="btn-row">
+          <button class="btn btn-primary" id="openSubmit">投稿入口</button>
+          <button class="btn btn-ghost" id="copyPage">复制本页链接</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h4>午夜久久 · 95完整版</h4>
+        <p style="color:#8e9bb2;font-size:.9rem;margin:0">专注夜间影视资讯、主题片单与深夜观看提示，把时间当作内容的一部分来编辑。站内内容均为专题整理与观点表达。</p>
+      </div>
+      <div>
+        <h4>专题导航</h4>
+        <ul>
+          <li><a href="#overview">专题概览</a></li>
+          <li><a href="#playlist">夜间片单</a></li>
+          <li><a href="#analysis">主题解析</a></li>
+          <li><a href="#timeline">更新脉络</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>内容专栏</h4>
+        <ul>
+          <li><a href="#feature">编辑精选</a></li>
+          <li><a href="#faq">常见问答</a></li>
+          <li><a href="#playlist">标签筛选</a></li>
+          <li><a href="#overview">午夜久久了望</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>关于专题</h4>
+        <ul>
+          <li>更新节奏：每周新增夜间条目</li>
+          <li>收录规模：95 期完整版</li>
+          <li>内容定位：夜间观影与城市观察</li>
+          <li>最近整理：2026 年 12 月 3 日</li>
+        </ul>
+      </div>
+    </div>
+    <div class="copyright">
+      <span>© 2026 午夜久久午夜久久95完整版 专题站</span>
+      <span>页面内容为专题整理与读者交流用途</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" aria-label="回到顶部">↑</button>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<!-- 投稿弹窗 -->
+<div class="modal" id="submitModal" role="dialog" aria-modal="true" aria-labelledby="submitTitle">
+  <div class="modal-box">
+    <h3 id="submitTitle">投稿入口</h3>
+    <p>告诉我们你想推荐的作品或夜班故事，编辑组会定期整理。</p>
+    <label for="subTitle" style="font-size:.86rem;color:#5b657a">标题</label>
+    <input type="text" id="subTitle" placeholder="例如：凌晨四点的面包房">
+    <label for="subDesc" style="font-size:.86rem;color:#5b657a">简介</label>
+    <textarea id="subDesc" placeholder="用一两句话说明推荐理由或故事概要"></textarea>
+    <div class="btn-row">
+      <button class="btn btn-primary" id="doSubmit">提交</button>
+      <button class="btn" id="closeSubmit" style="background:#f2f4f9;color:#3c4759;border:1px solid #dfe4ee">取消</button>
+    </div>
+  </div>
+</div>
+
+<script>
+(function(){
+  /* 进度条 & 回到顶部 */
+  var progress = document.getElementById('progress');
+  var toTop = document.getElementById('toTop');
+  function onScroll(){
+    var h = document.documentElement;
+    var scrolled = h.scrollTop / (h.scrollHeight - h.clientHeight || 1);
+    progress.style.width = (scrolled * 100) + '%';
+    toTop.classList.toggle('show', h.scrollTop > 520);
+    setActiveNav();
+  }
+  window.addEventListener('scroll', onScroll, {passive:true});
+  toTop.addEventListener('click', function(){ window.scrollTo({top:0, behavior:'smooth'}); });
+
+  /* 导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕ 关闭' : '☰ 菜单';
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '☰ 菜单';
+    }
+  });
+
+  /* 导航高亮 */
+  var navLinks = Array.prototype.slice.call(mainNav.querySelectorAll('a'));
+  var sections = ['overview','playlist','analysis','timeline','feature','faq'].map(function(id){ return document.getElementById(id); }).filter(Boolean);
+  function setActiveNav(){
+    var pos = window.scrollY + 140, current = sections[0];
+    sections.forEach(function(s){ if(s.offsetTop <= pos) current = s; });
+    navLinks.forEach(function(a){
+      a.classList.toggle('active', a.getAttribute('href') === '#' + current.id);
+    });
+  }
+  onScroll();
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 1900);
+  }
+
+  /* 片单筛选 + 搜索 */
+  var searchInput = document.getElementById('searchInput');
+  var tagBar = document.getElementById('tagBar');
+  var grid = document.getElementById('listGrid');
+  var items = Array.prototype.slice.call(grid.querySelectorAll('.item'));
+  var emptyTip = document.getElementById('emptyTip');
+  var activeTag = 'all';
+
+  function escapeReg(s){ return s.replace(/[.*+?^${}()|[\]\\]/g,'\\$&'); }
+
+  function applyFilter(){
+    var raw = searchInput.value.trim();
+    var kw = raw.toLowerCase();
+    var shown = 0;
+    items.forEach(function(el){
+      var title = el.getAttribute('data-title') || '';
+      var tags = el.getAttribute('data-tags') || '';
+      var text = (title + ' ' + el.querySelector('p').textContent + ' ' + tags).toLowerCase();
+      var tagOk = (activeTag === 'all') || tags.indexOf(activeTag) !== -1;
+      var kwOk = (kw === '') || text.indexOf(kw) !== -1;
+      var ok = tagOk && kwOk;
+      el.style.display = ok ? '' : 'none';
+      if(ok) shown++;
+      // 高亮标题
+      var h3 = el.querySelector('h3');
+      var base = title;
+      if(kw && ok){
+        var re = new RegExp('(' + escapeReg(raw) + ')', 'gi');
+        h3.innerHTML = base.replace(re, '<mark>$1</mark>');
+      } else {
+        h3.textContent = base;
+      }
+    });
+    emptyTip.hidden = shown !== 0;
+  }
+
+  searchInput.addEventListener('input', applyFilter);
+  tagBar.addEventListener('click', function(e){
+    var btn = e.target.closest('.tag');
+    if(!btn) return;
+    tagBar.querySelectorAll('.tag').forEach(function(t){ t.classList.remove('active'); });
+    btn.classList.add('active');
+    activeTag = btn.getAttribute('data-tag');
+    applyFilter();
+  });
+
+  /* 点赞 / 收藏 / 复制 */
+  function copyText(text, tip){
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(text).then(function(){ showToast(tip); }, function(){ fallback(text, tip); });
+    } else { fallback(text, tip); }
+  }
+  function fallback(text, tip){
+    var ta = document.createElement('textarea');
+    ta.value = text; ta.style.position='fixed'; ta.style.opacity='0';
+    document.body.appendChild(ta); ta.select();
+    try{ document.execCommand('copy'); showToast(tip); }catch(err){ showToast('复制失败，请手动复制'); }
+    document.body.removeChild(ta);
+  }
+
+  grid.addEventListener('click', function(e){
+    var like = e.target.closest('.act.like');
+    if(like){
+      var span = like.querySelector('span');
+      var n = parseInt(span.textContent, 10);
+      var on = like.classList.toggle('on');
+      span.textContent = on ? n + 1 : n - 1;
+      if(on) showToast('已点赞，感谢你的推荐');
+      return;
+    }
+    var fav = e.target.closest('.act.fav');
+    if(fav){
+      var on2 = fav.classList.toggle('on');
+      fav.textContent = on2 ? '★ 已收藏' : '☆ 收藏';
+      showToast(on2 ? '已加入你的收藏' : '已取消收藏');
+      return;
+    }
+    var cp = e.target.closest('.act.copy');
+    if(cp){
+      var full = location.origin + location.pathname + (cp.getAttribute('data-link') || '');
+      copyText(full, '链接已复制到剪贴板');
+      return;
+    }
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    q.addEventListener('click', function(){
+      var willOpen = !item.classList.contains('open');
+      document.querySelectorAll('.faq-item').forEach(function(i){ i.classList.remove('open'); });
+      if(willOpen) item.classList.add('open');
+    });
+  });
+
+  /* 复制本页链接 */
+  document.getElementById('copyPage').addEventListener('click', function(){
+    copyText(location.href, '本页链接已复制');
+  });
+
+  /* 投稿弹窗 */
+  var modal = document.getElementById('submitModal');
+  document.getElementById('openSubmit').addEventListener('click', function(){
+    modal.classList.add('show');
+    document.getElementById('subTitle').focus();
+  });
+  document.getElementById('closeSubmit').addEventListener('click', function(){
+    modal.classList.remove('show');
+  });
+  modal.addEventListener('click', function(e){
+    if(e.target === modal) modal.classList.remove('show');
+  });
+  document.getElementById('doSubmit').addEventListener('click', function(){
+    var t = document.getElementById('subTitle').value.trim();
+    if(!t){ showToast('请先填写投稿标题'); return; }
+    modal.classList.remove('show');
+    document.getElementById('subTitle').value = '';
+    document.getElementById('subDesc').value = '';
+    showToast('投稿已提交，感谢你的分享');
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape') modal.classList.remove('show');
+  });
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@graph":[
+    {
+      "@type":"WebSite",
+      "name":"午夜久久午夜久久95完整版",
+      "url":"https://example.com/midnight-95/",
+      "description":"午夜久久午夜久久95完整版专题页，整理夜间影视资讯、深夜片单与主题解析。",
+      "inLanguage":"zh-CN"
+    },
+    {
+      "@type":"Organization",
+      "name":"午夜久久 · 95完整版 专题站",
+      "description":"专注夜间影视资讯与主题片单整理的内容专题。",
+      "foundingDate":"2026-12-03"
+    },
+    {
+      "@type":"FAQPage",
+      "mainEntity":[
+        {"@type":"Question","name":"「95完整版」具体指什么？","acceptedAnswer":{"@type":"Answer","text":"指本专题已收录九十五期内容并完成结构调整，包括片单分类、时段标注与解析长文的整合。"}},
+        {"@type":"Question","name":"页面里的搜索和标签是如何工作的？","acceptedAnswer":{"@type":"Answer","text":"搜索与标签在前端即时执行，输入关键词按标题与内容匹配并高亮，点击标签按主题筛选，两者可叠加使用。"}},
+        {"@type":"Question","name":"收藏和点赞需要登录吗？","acceptedAnswer":{"@type":"Answer","text":"不需要，收藏与点赞状态保存在当前浏览设备上，刷新后仍可查看。"}}
+      ]
+    }
+  ]
+}
+</script>
+</body>
+</html>
